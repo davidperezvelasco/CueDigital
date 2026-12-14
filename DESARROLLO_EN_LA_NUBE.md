@@ -106,4 +106,4 @@ trabajo ajeno ni subir datos de producción para reproducir fallos.
   aparte en Windows; eso NO demuestra dónde se detuvo Linux ni sustituye la suite completa.
 - La base local del agricultor conserva la huella SHA-256 comprobada antes de publicar.
 
-Estado de las comprobaciones: https://github.com/ErDeivih/CueDigital/actions
+Estado de las comprobaciones: https://github.com/davidperezvelasco/CueDigital/actions
